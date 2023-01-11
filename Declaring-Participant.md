@@ -1,0 +1,1 @@
+[[/assets/declaring_participant.png|alt=Declaring Participant]]
