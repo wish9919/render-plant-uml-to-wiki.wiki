@@ -1,0 +1,1 @@
+[[/assets/bob_and_alice.png|alt=Bob and alice]]
